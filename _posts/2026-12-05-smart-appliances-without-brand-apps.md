@@ -1,5 +1,6 @@
 ---
 title: 不裝原廠 App 的智慧家電
+date: "2026-12-05 12:17"
 url_name: smart-appliances-without-brand-apps
 author: Buege
 ---
