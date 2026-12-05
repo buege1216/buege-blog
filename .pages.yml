@@ -12,8 +12,8 @@ content:
     filename: "{year}-{month}-{day}-{url_name}.md"
     view:
       primary: title
-      sort: date
-      order: desc
+      sort: [date]
+      default: { sort: date, order: desc }
     fields:
       - name: title
         label: 標題
